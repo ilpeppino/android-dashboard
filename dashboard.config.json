@@ -1,0 +1,17 @@
+{
+  "profiles": [
+    {
+      "projectName": "FarmakoMed",
+      "packageName": "com.gtemp1.farmakomed",
+      "displayName": "FarmakoMed",
+      "logTags": ["ReactNativeJS", "AndroidRuntime", "FarmakoMed", "LiteRT", "TFLite", "MedicationProvider", "Reminder"],
+      "importantKeywords": ["error", "exception", "crash", "provider", "inference", "reminder", "notification", "aifa", "cbg", "openfda", "rxnorm"],
+      "ignoredKeywords": ["Choreographer", "OpenGLRenderer"],
+      "crashPatterns": ["FATAL EXCEPTION", "AndroidRuntime", "TypeError", "ReferenceError"],
+      "anrPatterns": ["ANR in", "Application Not Responding"],
+      "defaultFilters": { "levels": ["E", "W", "I"] },
+      "sensitivePatterns": ["email", "phone", "location", "token", "apiKey", "authorization"]
+    }
+  ],
+  "activeProject": "FarmakoMed"
+}
